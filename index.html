@@ -2252,12 +2252,18 @@
                     defMap[item.id] = item;
                 });
 
-                var changedItems = [];
                 var currentAll = state.packages.concat(state.addons);
+                var currentIds = currentAll.map(function (cur) { return toShortId(cur.id); });
+                var defaultIds = Object.keys(defMap).map(function (id) { return toShortId(id); });
+                var isSameOrderAndIds = currentIds.length === defaultIds.length && currentIds.every(function (id, idx) {
+                    return id === defaultIds[idx];
+                });
+
+                var changedItems = [];
                 for (var i = 0; i < currentAll.length; i++) {
                     var cur = currentAll[i];
                     var def = defMap[cur.id];
-                    if (!def || def.name !== cur.name || def.price !== cur.price || def.badge !== cur.badge || def.details !== cur.details || def.category !== cur.category) {
+                    if (!isSameOrderAndIds || !def || def.name !== cur.name || def.price !== cur.price || def.badge !== cur.badge || def.details !== cur.details || def.category !== cur.category) {
                         var catCode = cur.category === 'Photo Packages' ? 0
                             : (cur.category === 'Engagement Packages' ? 1
                             : (cur.category === 'Promo Packages' ? 2 : 3));
@@ -2311,7 +2317,7 @@
                     ]);
                 }
 
-                return JSON.stringify([changedItems, activeOffers]);
+                return JSON.stringify([changedItems, activeOffers, isSameOrderAndIds ? 1 : 0]);
             }
 
             function buildPackagesShareUrlAsync(callback) {
@@ -2347,6 +2353,12 @@
                 var cats = ['Photo Packages', 'Engagement Packages', 'Promo Packages', 'Add-ons'];
                 var cItems = Array.isArray(decodedRaw) ? decodedRaw[0] : (decodedRaw && decodedRaw.c);
                 var oItems = Array.isArray(decodedRaw) ? decodedRaw[1] : (decodedRaw && decodedRaw.o);
+                var keepUnchangedDefaults = Array.isArray(decodedRaw) && decodedRaw.length >= 3 ? (decodedRaw[2] === 1) : true;
+
+                if (!keepUnchangedDefaults) {
+                    base.packages = [];
+                    base.addons = [];
+                }
 
                 if (Array.isArray(cItems)) {
                     for (var i = 0; i < cItems.length; i++) {
