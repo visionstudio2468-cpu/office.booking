@@ -2302,13 +2302,13 @@
                     var dpCode = getOfferDisplayMode(off) === 'top_only' ? 1 : 0;
                     var dcCode = off.discountType === 'percent' ? 1 : 0;
                     var shortTargets = (off.targetPackageIds || []).map(toShortId);
-                    var eMin = off.expiresAt ? Math.floor(Date.parse(off.expiresAt) / 60000) : 0;
+                    var eHr = off.expiresAt ? Math.floor(Date.parse(off.expiresAt) / 3600000) : 0;
                     activeOffers.push([
-                        off.title || 'عرض خاص',
+                        off.title || '',
                         mCode,
                         dpCode,
                         Number(off.countdownDays) || 0,
-                        eMin,
+                        eHr,
                         dcCode,
                         Number(off.discountValue) || 0,
                         shortTargets,
@@ -2317,11 +2317,12 @@
                     ]);
                 }
 
-                return JSON.stringify([changedItems, activeOffers, isSameOrderAndIds ? 1 : 0]);
+                return JSON.stringify(isSameOrderAndIds ? [changedItems, activeOffers] : [changedItems, activeOffers, 0]);
             }
 
             function buildPackagesShareUrlAsync(callback) {
-                var baseUrl = (window.location.origin + window.location.pathname).replace(/\/index\.html$/i, '/');
+                var rawPath = window.location.pathname.replace(/\/index\.html$/i, '/');
+                var baseUrl = window.location.origin + (rawPath === '/' ? '' : rawPath);
                 var rawPayload = buildCompactCatalogPayload();
 
                 if (rawPayload === '0' || rawPayload.charAt(0) === 'd' || rawPayload.charAt(0) === 's' || rawPayload.charAt(0) === 'm') {
@@ -2353,7 +2354,7 @@
                 var cats = ['Photo Packages', 'Engagement Packages', 'Promo Packages', 'Add-ons'];
                 var cItems = Array.isArray(decodedRaw) ? decodedRaw[0] : (decodedRaw && decodedRaw.c);
                 var oItems = Array.isArray(decodedRaw) ? decodedRaw[1] : (decodedRaw && decodedRaw.o);
-                var keepUnchangedDefaults = Array.isArray(decodedRaw) && decodedRaw.length >= 3 ? (decodedRaw[2] === 1) : true;
+                var keepUnchangedDefaults = Array.isArray(decodedRaw) && decodedRaw.length >= 3 ? (decodedRaw[2] !== 0) : true;
 
                 if (!keepUnchangedDefaults) {
                     base.packages = [];
@@ -2392,7 +2393,7 @@
                     for (var j = 0; j < oItems.length; j++) {
                         var r = oItems[j];
                         var expVal = Number(r[4]) || 0;
-                        var expMs = expVal > 100000000 ? (expVal * 1000) : (expVal * 60000);
+                        var expMs = expVal > 100000000 ? (expVal * 1000) : (expVal > 10000000 ? (expVal * 60000) : (expVal * 3600000));
                         parsedOffers.push({
                             id: 'shared_off_' + j,
                             title: r[0] || 'عرض خاص',
