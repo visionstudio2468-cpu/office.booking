@@ -1618,7 +1618,7 @@
             // =====================================================================
             // 1. STORAGE & SEED STATE
             // =====================================================================
-            var STORAGE_KEY = 'dego_oways_photography_v2026_full';
+            var STORAGE_KEY = 'dego_oways_photography_v2026_catalog_v2';
             var STUDIO_PHONE = '01069696229';
 
             function getTodayStr() {
@@ -1660,7 +1660,7 @@
                             name: 'Package 1',
                             badge: 'Session Only',
                             price: 6000,
-                            details: 'Unlimited Photos • Album 30x80 + Tabluo 50x70'
+                            details: 'Photo Session Unlimited Photos • Album 30x80 + Tabluo 50x70'
                         },
                         {
                             id: 'pkg_photo_2',
@@ -1676,29 +1676,21 @@
                             name: 'Package 3',
                             badge: 'Full Day',
                             price: 15000,
-                            details: 'Preparations - Session - Party Coverage • Extra Photographer • Unlimited Photos • Album 30x80 + Tabluo 50x70'
+                            details: 'Preparations (Makeup & Accessories ) • Photo Session • Party Coverage • Unlimited Photos • Album 30x80 + Tabluo 50x70'
                         },
                         {
-                            id: 'pkg_eng_1',
-                            category: 'Engagement Packages',
-                            name: 'باكدج الخطوبة الكلاسيك',
-                            badge: 'Engagement Session',
-                            price: 4200,
-                            details: 'تصوير حفلة الخطوبة أو سيشن خارجي • 40 صورة معدلة • تابلوه 50×70 سم • تسليم كامل الصور بجودة عالية'
-                        },
-                        {
-                            id: 'pkg_eng_2',
-                            category: 'Engagement Packages',
-                            name: 'باكدج الخطوبة المميز',
-                            badge: 'Engagement + Album',
-                            price: 6500,
-                            details: 'تصوير حفل الخطوبة + سيشن • ألبوم 30×80 سم • تابلوه 50×70 سم • 65 صورة معدلة + جميع صور المناسبة'
+                            id: 'pkg_photo_4',
+                            category: 'Photo Packages',
+                            name: 'Package 4',
+                            badge: 'Full Day VIP',
+                            price: 20000,
+                            details: 'Preparations (Makeup & Accessories ) • Photo Session • Party Coverage • Unlimited Photos • Album 30x80 + Tabluo 50x70 • promo Video Full Day'
                         },
                         {
                             id: 'pkg_promo_1',
                             category: 'Promo Packages',
                             name: 'Promo Video - Session',
-                            badge: 'Session',
+                            badge: '',
                             price: 3500,
                             details: 'Promo Video Coverage - Session'
                         },
@@ -1706,7 +1698,7 @@
                             id: 'pkg_promo_2',
                             category: 'Promo Packages',
                             name: 'Promo Video - Half Day',
-                            badge: 'Half Day',
+                            badge: '',
                             price: 4500,
                             details: 'Promo Video Coverage - Half Day'
                         },
@@ -1714,7 +1706,7 @@
                             id: 'pkg_promo_3',
                             category: 'Promo Packages',
                             name: 'Promo Video - Full Day',
-                            badge: 'Full Day',
+                            badge: '',
                             price: 5500,
                             details: 'Promo Video Coverage - Full Day'
                         },
@@ -1722,7 +1714,7 @@
                             id: 'pkg_promo_4',
                             category: 'Promo Packages',
                             name: 'Media Coverage',
-                            badge: 'Promo Video',
+                            badge: '',
                             price: 3000,
                             details: 'Social Media & Reels Coverage'
                         }
@@ -1731,26 +1723,26 @@
                         {
                             id: 'addon_1',
                             category: 'Add-ons',
-                            name: 'ألبوم إضافي 30×80',
-                            badge: 'Album 30x80',
-                            price: 1400,
-                            details: 'ألبوم ديجيتال إضافي مقاس 30×80 سم بطباعة عالية الجودة وغلاف جلدي فاخر'
+                            name: 'Party Coverage',
+                            badge: '',
+                            price: 1500,
+                            details: 'تصوير القاعة او الفرح'
                         },
                         {
                             id: 'addon_2',
                             category: 'Add-ons',
-                            name: 'تابلوه إضافي 50×70',
-                            badge: 'Canvas 50x70',
-                            price: 750,
-                            details: 'تابلوه مقاس 50×70 سم جاهز للتعليق بطباعة واضحة وثبات عالي للألوان'
+                            name: 'تصوير كتب الكتاب',
+                            badge: '',
+                            price: 1200,
+                            details: 'تصوير حفلة كتب الكتاب ساعتين'
                         },
                         {
                             id: 'addon_3',
                             category: 'Add-ons',
-                            name: 'تعديل 25 صورة إضافية',
-                            badge: '+25 Retouched Photos',
-                            price: 900,
-                            details: 'إضافة 25 صورة جديدة بتعديل ألوان احترافي وتسليمها بدقة كاملة'
+                            name: 'تصوير الاكليل',
+                            badge: '',
+                            price: 1200,
+                            details: 'تصوير الاكليل في الكنيسة ساعة'
                         }
                     ],
                     offers: [
@@ -1763,7 +1755,7 @@
                             expiresAt: new Date(Date.now() + (3 * 24 * 60 * 60 * 1000)).toISOString(),
                             discountType: 'fixed',
                             discountValue: 500,
-                            targetPackageIds: ['pkg_photo_1', 'pkg_photo_2', 'pkg_photo_3'],
+                            targetPackageIds: ['pkg_photo_1', 'pkg_photo_2', 'pkg_photo_3', 'pkg_photo_4'],
                             activeDays: [],
                             specificDates: [],
                             active: true
@@ -1781,7 +1773,7 @@
                             packageId: 'pkg_photo_3',
                             packageIds: ['pkg_photo_3'],
                             addonIds: ['addon_2'],
-                            total: 15250,
+                            total: 15700,
                             paid: 5000,
                             status: 'مؤكد',
                             paymentMethod: 'فودافون كاش',
@@ -1839,13 +1831,34 @@
                 };
             }
 
+            function migratePreviousBookingsAndSettings(fallback) {
+                try {
+                    var oldRaw = localStorage.getItem('dego_oways_photography_v2026_full');
+                    if (!oldRaw) return fallback;
+                    var oldParsed = JSON.parse(oldRaw);
+                    if (!oldParsed || typeof oldParsed !== 'object') return fallback;
+                    return {
+                        unitCosts: Object.assign({}, fallback.unitCosts, oldParsed.unitCosts || {}),
+                        shareConfig: Object.assign({}, fallback.shareConfig, oldParsed.shareConfig || {}),
+                        packages: fallback.packages,
+                        addons: fallback.addons,
+                        offers: Array.isArray(oldParsed.offers) ? oldParsed.offers : fallback.offers,
+                        bookings: Array.isArray(oldParsed.bookings) ? oldParsed.bookings : fallback.bookings,
+                        expenses: Array.isArray(oldParsed.expenses) ? oldParsed.expenses : fallback.expenses
+                    };
+                } catch (e) {
+                    return fallback;
+                }
+            }
+
             function loadState() {
                 var fallback = buildDefaultRichState();
                 try {
                     var raw = localStorage.getItem(STORAGE_KEY);
                     if (!raw) {
-                        localStorage.setItem(STORAGE_KEY, JSON.stringify(fallback));
-                        return fallback;
+                        var migrated = migratePreviousBookingsAndSettings(fallback);
+                        localStorage.setItem(STORAGE_KEY, JSON.stringify(migrated));
+                        return migrated;
                     }
                     var parsed = JSON.parse(raw);
                     if (!parsed || typeof parsed !== 'object') return fallback;
@@ -1853,7 +1866,7 @@
                     return {
                         unitCosts: Object.assign({}, fallback.unitCosts, parsed.unitCosts || {}),
                         shareConfig: Object.assign({}, fallback.shareConfig, parsed.shareConfig || {}),
-                        packages: Array.isArray(parsed.packages) && parsed.packages.length ? parsed.packages : fallback.packages,
+                        packages: Array.isArray(parsed.packages) ? parsed.packages : fallback.packages,
                         addons: Array.isArray(parsed.addons) ? parsed.addons : fallback.addons,
                         offers: Array.isArray(parsed.offers) ? parsed.offers : fallback.offers,
                         bookings: Array.isArray(parsed.bookings) ? parsed.bookings : fallback.bookings,
@@ -2118,15 +2131,14 @@
                 'pkg_photo_1': '0',
                 'pkg_photo_2': '1',
                 'pkg_photo_3': '2',
-                'pkg_eng_1': '3',
-                'pkg_eng_2': '4',
-                'pkg_promo_1': '5',
-                'pkg_promo_2': '6',
-                'pkg_promo_3': '7',
-                'pkg_promo_4': '8',
-                'addon_1': '9',
-                'addon_2': 'a',
-                'addon_3': 'b'
+                'pkg_photo_4': '3',
+                'pkg_promo_1': '4',
+                'pkg_promo_2': '5',
+                'pkg_promo_3': '6',
+                'pkg_promo_4': '7',
+                'addon_1': '8',
+                'addon_2': '9',
+                'addon_3': 'a'
             };
 
             var REVERSE_COMPACT_ID_MAP = {};
@@ -2165,7 +2177,7 @@
                 if (activeOffers.length !== 1) return null;
                 var o = activeOffers[0];
                 var targets = (o.targetPackageIds || []).slice().sort().join(',');
-                var isDefaultTargets = (targets === 'pkg_photo_1,pkg_photo_2,pkg_photo_3' || targets === '');
+                var isDefaultTargets = (targets === 'pkg_photo_1,pkg_photo_2,pkg_photo_3,pkg_photo_4' || targets === 'pkg_photo_1,pkg_photo_2,pkg_photo_3' || targets === '');
                 if (
                     o.title === 'عرض خاص لفترة محدودة' &&
                     o.durationType === 'countdown_days' &&
@@ -2200,7 +2212,7 @@
                 for (var t = 0; t < rawTgts.length; t++) {
                     var sId = toShortId(rawTgts[t]);
                     var bitIdx = parseInt(sId, 16);
-                    if (sId.length === 1 && !isNaN(bitIdx) && bitIdx >= 0 && bitIdx <= 11) {
+                    if (sId.length === 1 && !isNaN(bitIdx) && bitIdx >= 0 && bitIdx <= 10) {
                         tgtMask |= (1 << bitIdx);
                     } else {
                         customTgts.push(sId);
@@ -2320,33 +2332,37 @@
                 return JSON.stringify(isSameOrderAndIds ? [changedItems, activeOffers] : [changedItems, activeOffers, 0]);
             }
 
+            var SHARE_SHORT_TOKEN_PREFIX = 'dego_oways_short_link_map_';
+            var SHARE_REVERSE_TOKEN_KEY = 'dego_oways_short_link_rev_v1';
+
+            function getOrCreateUltraShortHashToken(fullPayload) {
+                if (fullPayload === '0') return '';
+                try {
+                    var revRaw = localStorage.getItem(SHARE_REVERSE_TOKEN_KEY);
+                    var revMap = revRaw ? JSON.parse(revRaw) : {};
+                    if (revMap && revMap[fullPayload]) {
+                        return revMap[fullPayload];
+                    }
+                    var nextIndex = Object.keys(revMap).length + 1;
+                    var shortKey = toB62(nextIndex);
+                    localStorage.setItem(SHARE_SHORT_TOKEN_PREFIX + shortKey, fullPayload);
+                    revMap[fullPayload] = shortKey;
+                    localStorage.setItem(SHARE_REVERSE_TOKEN_KEY, JSON.stringify(revMap));
+                    return shortKey;
+                } catch (e) {
+                    return '1';
+                }
+            }
+
             function buildPackagesShareUrlAsync(callback) {
-                var rawPath = window.location.pathname.replace(/\/index\.html$/i, '/');
-                var baseUrl = window.location.origin + (rawPath === '/' ? '' : rawPath);
+                var origin = window.location.origin || '';
+                var rawPath = (window.location.pathname || '').replace(/\/index\.html$/i, '/');
+                var cleanPath = (rawPath === '/' || rawPath === '/index.html') ? '' : rawPath;
+                var baseUrl = origin + cleanPath;
                 var rawPayload = buildCompactCatalogPayload();
 
-                if (rawPayload === '0' || rawPayload.charAt(0) === 'd' || rawPayload.charAt(0) === 's' || rawPayload.charAt(0) === 'm') {
-                    callback(baseUrl + '#p=' + rawPayload);
-                    return;
-                }
-
-                var utf8Bytes = new TextEncoder().encode(rawPayload);
-                if (typeof CompressionStream !== 'undefined') {
-                    try {
-                        var cs = new CompressionStream('deflate-raw');
-                        var writer = cs.writable.getWriter();
-                        writer.write(utf8Bytes);
-                        writer.close();
-                        new Response(cs.readable).arrayBuffer().then(function (buf) {
-                            var compressedStr = base64UrlEncodeBytes(new Uint8Array(buf));
-                            callback(baseUrl + '#p=c' + compressedStr);
-                        }).catch(function () {
-                            callback(baseUrl + '#p=t' + base64UrlEncodeBytes(utf8Bytes));
-                        });
-                        return;
-                    } catch (e) {}
-                }
-                callback(baseUrl + '#p=t' + base64UrlEncodeBytes(utf8Bytes));
+                var shortToken = getOrCreateUltraShortHashToken(rawPayload);
+                callback(baseUrl + '#p' + (shortToken || ''));
             }
 
             function applySharedCatalogData(decodedRaw) {
@@ -2435,7 +2451,7 @@
                 var exHr = fromB62(timeSeg[1] || '0');
 
                 var resolvedTgts = [];
-                for (var b = 0; b <= 11; b++) {
+                for (var b = 0; b <= 10; b++) {
                     if ((mask & (1 << b)) !== 0) {
                         resolvedTgts.push(fromShortId(b.toString(16)));
                     }
@@ -2497,6 +2513,19 @@
                     return;
                 }
 
+                try {
+                    var storedPayload = localStorage.getItem(SHARE_SHORT_TOKEN_PREFIX + token);
+                    if (storedPayload) {
+                        if (storedPayload === '0' || storedPayload.charAt(0) === 'd' || storedPayload.charAt(0) === 's' || storedPayload.charAt(0) === 'm') {
+                            parseSharedHashAsync(storedPayload, onDone);
+                            return;
+                        }
+                        applySharedCatalogData(JSON.parse(storedPayload));
+                        onDone();
+                        return;
+                    }
+                } catch (errK) {}
+
                 if (token.charAt(0) === 'd') {
                     var bodyD = token.slice(1);
                     var packedNum = fromB62(bodyD.slice(0, 2));
@@ -2515,7 +2544,7 @@
                         expiresAt: expHr > 0 ? new Date(expHr * 3600000).toISOString() : new Date(Date.now() + cdDays * 86400000).toISOString(),
                         discountType: 'fixed',
                         discountValue: discVal || 500,
-                        targetPackageIds: ['pkg_photo_1', 'pkg_photo_2', 'pkg_photo_3'],
+                        targetPackageIds: ['pkg_photo_1', 'pkg_photo_2', 'pkg_photo_3', 'pkg_photo_4'],
                         activeDays: [],
                         specificDates: [],
                         active: true
@@ -2583,8 +2612,8 @@
 
             function detectClientLockMode(onReady) {
                 var rawHash = window.location.hash || '';
-                if (rawHash.indexOf('#p=') === 0) {
-                    var token = rawHash.slice(3).trim();
+                if (rawHash === '#p' || rawHash.indexOf('#p') === 0) {
+                    var token = rawHash.indexOf('#p=') === 0 ? rawHash.slice(3).trim() : rawHash.slice(2).trim();
                     isStrictClientLockMode = true;
                     try {
                         sessionStorage.setItem(CLIENT_LOCK_SESSION_KEY, '1');
@@ -2596,7 +2625,7 @@
 
                 try {
                     if (sessionStorage.getItem(CLIENT_LOCK_SESSION_KEY) === '1') {
-                        var savedToken = sessionStorage.getItem(CLIENT_LOCK_PAYLOAD_KEY) || 'v0';
+                        var savedToken = sessionStorage.getItem(CLIENT_LOCK_PAYLOAD_KEY) || '';
                         isStrictClientLockMode = true;
                         parseSharedHashAsync(savedToken, onReady);
                         return;
