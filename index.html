@@ -4227,8 +4227,10 @@
                     e.preventDefault();
                     var idVal = document.getElementById('cat_item_id').value.trim();
                     var catVal = document.getElementById('cat_item_category').value;
+                    var origIsAddon = document.getElementById('cat_item_orig_is_addon').value === '1';
+                    var newIsAddon = catVal === 'Add-ons';
                     var itemObj = {
-                        id: idVal || ((catVal === 'Add-ons' ? 'addon_' : 'pkg_') + Date.now()),
+                        id: idVal || ((newIsAddon ? 'addon_' : 'pkg_') + Date.now()),
                         category: catVal,
                         name: document.getElementById('cat_item_name').value.trim(),
                         badge: document.getElementById('cat_item_badge').value.trim(),
@@ -4236,11 +4238,21 @@
                         details: document.getElementById('cat_item_details').value.trim()
                     };
 
-                    state.packages = state.packages.filter(function (p) { return p.id !== itemObj.id; });
-                    state.addons = state.addons.filter(function (a) { return a.id !== itemObj.id; });
+                    if (idVal && origIsAddon === newIsAddon) {
+                        var targetList = newIsAddon ? state.addons : state.packages;
+                        var existingIdx = targetList.findIndex(function (x) { return x.id === idVal; });
+                        if (existingIdx !== -1) {
+                            targetList[existingIdx] = itemObj;
+                        } else {
+                            targetList.push(itemObj);
+                        }
+                    } else {
+                        state.packages = state.packages.filter(function (p) { return p.id !== itemObj.id; });
+                        state.addons = state.addons.filter(function (a) { return a.id !== itemObj.id; });
 
-                    if (catVal === 'Add-ons') state.addons.push(itemObj);
-                    else state.packages.push(itemObj);
+                        if (newIsAddon) state.addons.push(itemObj);
+                        else state.packages.push(itemObj);
+                    }
 
                     saveState();
                     closeModal('modal_catalog_item');
