@@ -757,11 +757,11 @@
         <div id="standardAdminTopBar" class="top-action-pill-bar p-1.5 mb-3.5">
             <button type="button" id="quickPackagesTopBtn" data-top-pill="packages"
                 class="top-action-pill-item cursor-pointer">
-                <span>عرض الباكدجات</span>
+                <span>عرض الباكيدجات</span>
             </button>
             <button type="button" id="copyShareLinksBtn" data-top-pill="share"
                 class="top-action-pill-item cursor-pointer"
-                title="مشاركة وإرسال رابط الباكدجات عبر واتساب">
+                title="مشاركة وإرسال رابط الباكيدجات عبر واتساب">
                 <svg class="w-3 h-3 text-current shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/>
                 </svg>
@@ -786,7 +786,7 @@
             </button>
             <button type="button" data-nav-tab="catalog" id="tabBtn_catalog"
                 class="py-2.5 px-1 rounded-xl text-[11px] sm:text-xs font-extrabold transition flex items-center justify-center gap-1 text-[#9CA3AF] hover:text-white hover:bg-[#252932] cursor-pointer">
-                <span>الباكدجات</span>
+                <span>الباكيدجات</span>
             </button>
             <button type="button" data-nav-tab="offers" id="tabBtn_offers"
                 class="py-2.5 px-1 rounded-xl text-[11px] sm:text-xs font-extrabold transition flex items-center justify-center gap-1 text-[#9CA3AF] hover:text-white hover:bg-[#252932] cursor-pointer">
@@ -988,14 +988,14 @@
         <section id="view_catalog" class="hidden space-y-4">
             <div class="studio-card p-4 flex flex-wrap items-center justify-between gap-2">
                 <div>
-                    <h2 class="text-base sm:text-lg font-black text-white">الباكدجات والإضافات</h2>
+                    <h2 class="text-base sm:text-lg font-black text-white">الباكيدجات والإضافات</h2>
                     <p class="font-en text-xs text-[#9CA3AF]" dir="ltr">Photo Packages (Wedding) • Engagement Packages • Promo Packages • Add-ons</p>
                 </div>
                 <div class="flex items-center gap-2 flex-wrap">
                     <button type="button" id="openAddCatalogItemBtn"
                         class="btn-blue-primary px-4 py-2 text-xs sm:text-sm flex items-center gap-1 cursor-pointer">
                         <span>+</span>
-                        <span>إضافة باكدج / إضافة</span>
+                        <span>إضافة باكيدج / إضافة</span>
                     </button>
                 </div>
             </div>
@@ -1089,38 +1089,37 @@
 
             <form id="form_booking" class="space-y-3">
                 <input type="hidden" id="bk_id">
-                <input type="hidden" id="bk_paymentMethod" value="نقدي">
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                     <div>
-                        <label for="bk_groomName" class="block text-xs font-extrabold text-[#93C5FD] mb-1">اسم العريس *</label>
-                        <input type="text" id="bk_groomName" required placeholder="أدخل اسم العريس" class="booking-modal-field w-full py-2.5 px-3 text-sm font-bold">
+                        <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">اسم العريس *</label>
+                        <input type="text" id="bk_groomName" required placeholder="مثال: أحمد محمود" class="booking-modal-field w-full py-2 px-3 text-xs sm:text-sm font-bold">
                     </div>
                     <div>
-                        <label for="bk_brideName" class="block text-xs font-extrabold text-[#93C5FD] mb-1">اسم العروسة</label>
-                        <input type="text" id="bk_brideName" placeholder="أدخل اسم العروسة" class="booking-modal-field w-full py-2.5 px-3 text-sm font-bold">
+                        <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">اسم العروسة</label>
+                        <input type="text" id="bk_brideName" placeholder="مثال: سارة علي" class="booking-modal-field w-full py-2 px-3 text-xs sm:text-sm font-bold">
                     </div>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                     <div>
-                        <label for="bk_phone" class="block text-xs font-extrabold text-[#93C5FD] mb-1">رقم العريس *</label>
-                        <input type="tel" id="bk_phone" required placeholder="010xxxxxxxx" class="booking-modal-field w-full py-2.5 px-3 text-sm tabular-price font-bold" dir="ltr">
+                        <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">رقم هاتف العريس *</label>
+                        <input type="tel" id="bk_phone" required placeholder="010xxxxxxxx" class="booking-modal-field w-full py-2 px-3 text-xs sm:text-sm tabular-price font-bold" dir="ltr">
                     </div>
                     <div>
-                        <label for="bk_altPhone" class="block text-xs font-extrabold text-[#93C5FD] mb-1">رقم آخر</label>
-                        <input type="tel" id="bk_altPhone" placeholder="رقم إضافي (اختياري)" class="booking-modal-field w-full py-2.5 px-3 text-sm tabular-price font-bold" dir="ltr">
+                        <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">رقم هاتف إضافي</label>
+                        <input type="tel" id="bk_altPhone" placeholder="01xxxxxxxxx" class="booking-modal-field w-full py-2 px-3 text-xs sm:text-sm tabular-price font-bold" dir="ltr">
                     </div>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                     <div>
-                        <label for="bk_date" class="block text-xs font-bold text-[#9CA3AF] mb-1">تاريخ المناسبة *</label>
-                        <input type="date" id="bk_date" required class="booking-modal-field w-full py-2 px-3 text-sm tabular-price">
+                        <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">تاريخ المناسبة *</label>
+                        <input type="date" id="bk_date" required class="booking-modal-field w-full py-2 px-3 text-xs sm:text-sm tabular-price font-bold" dir="ltr">
                     </div>
                     <div>
-                        <label for="bk_status" class="block text-xs font-bold text-[#9CA3AF] mb-1">حالة الحجز</label>
-                        <select id="bk_status" class="booking-modal-field w-full py-2 px-3 text-sm font-bold">
+                        <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">حالة الحجز</label>
+                        <select id="bk_status" class="booking-modal-field w-full py-2 px-3 text-xs sm:text-sm font-extrabold">
                             <option value="مؤكد">مؤكد</option>
                             <option value="معلق">معلق</option>
                             <option value="منتهي">منتهي</option>
@@ -1129,93 +1128,89 @@
                 </div>
 
                 <div>
-                    <label for="bk_photoLocation" class="block text-xs font-bold text-[#9CA3AF] mb-1">لوكيشن التصوير *</label>
-                    <input type="text" id="bk_photoLocation" required placeholder="مثال: قاعة اللوتس أو سيشن خارجي" class="booking-modal-field w-full py-2 px-3 text-sm">
+                    <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">لوكيشن التصوير / القاعة</label>
+                    <input type="text" id="bk_photoLocation" placeholder="مثال: قصر البارون / فندق الماسة" class="booking-modal-field w-full py-2 px-3 text-xs sm:text-sm font-bold">
                 </div>
 
-                <div class="space-y-2">
-                    <!-- 1. Photo Packages (Wedding) Dropdown -->
-                    <div class="bg-[#16181D] border border-[#2E3340] rounded-xl p-3 space-y-2">
+                <!-- Packages & Add-ons Accordion Selectors -->
+                <div class="space-y-2 pt-1">
+                    <div class="rounded-xl bg-[#16181D] border border-[#2E3340] overflow-hidden">
                         <button type="button" data-bk-cat-trigger="photo" aria-expanded="false"
-                            class="w-full flex items-center justify-between gap-2 text-right py-1 cursor-pointer">
-                            <span class="font-en text-xs sm:text-sm font-extrabold text-[#93C5FD]" dir="ltr">Photo Packages (Wedding)</span>
-                            <span class="flex items-center gap-1.5 min-w-0">
-                                <span id="bk_photoSummaryBadge" class="text-xs font-bold text-white truncate max-w-[190px]">لم يتم الاختيار</span>
-                                <span id="bk_photoChevron" class="text-xs text-[#9CA3AF] shrink-0">▾</span>
-                            </span>
+                            class="w-full px-3 py-2.5 flex items-center justify-between gap-2 text-right hover:bg-[#1E2128] transition cursor-pointer">
+                            <span class="font-en text-xs font-extrabold text-[#93C5FD]" dir="ltr">Photo Packages (Wedding)</span>
+                            <span id="bk_photoSummaryBadge" class="text-[11px] font-bold text-[#9CA3AF] truncate max-w-[55%]">لم يتم الاختيار</span>
                         </button>
-                        <div id="bk_photoPackagesPanel" class="hidden pt-2 border-t border-[#2E3340]">
-                            <div id="bk_photoPackageSelect" class="flex flex-col gap-1.5"></div>
+                        <div id="bk_photoPackagesPanel" class="hidden p-2.5 border-t border-[#2E3340] space-y-1.5">
+                            <div id="bk_photoPackageSelect" class="space-y-1.5"></div>
                         </div>
                     </div>
 
-                    <!-- 2. Engagement Packages Dropdown -->
-                    <div class="bg-[#16181D] border border-[#2E3340] rounded-xl p-3 space-y-2">
+                    <div class="rounded-xl bg-[#16181D] border border-[#2E3340] overflow-hidden">
                         <button type="button" data-bk-cat-trigger="engagement" aria-expanded="false"
-                            class="w-full flex items-center justify-between gap-2 text-right py-1 cursor-pointer">
-                            <span class="font-en text-xs sm:text-sm font-extrabold text-[#93C5FD]" dir="ltr">Engagement Packages</span>
-                            <span class="flex items-center gap-1.5 min-w-0">
-                                <span id="bk_engSummaryBadge" class="text-xs font-bold text-white truncate max-w-[190px]">لم يتم الاختيار</span>
-                                <span id="bk_engChevron" class="text-xs text-[#9CA3AF] shrink-0">▾</span>
-                            </span>
+                            class="w-full px-3 py-2.5 flex items-center justify-between gap-2 text-right hover:bg-[#1E2128] transition cursor-pointer">
+                            <span class="font-en text-xs font-extrabold text-[#93C5FD]" dir="ltr">Engagement Packages</span>
+                            <span id="bk_engSummaryBadge" class="text-[11px] font-bold text-[#9CA3AF] truncate max-w-[55%]">لم يتم الاختيار</span>
                         </button>
-                        <div id="bk_engPackagesPanel" class="hidden pt-2 border-t border-[#2E3340]">
-                            <div id="bk_engPackageSelect" class="flex flex-col gap-1.5"></div>
+                        <div id="bk_engPackagesPanel" class="hidden p-2.5 border-t border-[#2E3340] space-y-1.5">
+                            <div id="bk_engPackageSelect" class="space-y-1.5"></div>
                         </div>
                     </div>
 
-                    <!-- 3. Promo Packages Dropdown -->
-                    <div class="bg-[#16181D] border border-[#2E3340] rounded-xl p-3 space-y-2">
+                    <div class="rounded-xl bg-[#16181D] border border-[#2E3340] overflow-hidden">
                         <button type="button" data-bk-cat-trigger="promo" aria-expanded="false"
-                            class="w-full flex items-center justify-between gap-2 text-right py-1 cursor-pointer">
-                            <span class="font-en text-xs sm:text-sm font-extrabold text-[#93C5FD]" dir="ltr">Promo Packages</span>
-                            <span class="flex items-center gap-1.5 min-w-0">
-                                <span id="bk_promoSummaryBadge" class="text-xs font-bold text-white truncate max-w-[190px]">لم يتم الاختيار</span>
-                                <span id="bk_promoChevron" class="text-xs text-[#9CA3AF] shrink-0">▾</span>
-                            </span>
+                            class="w-full px-3 py-2.5 flex items-center justify-between gap-2 text-right hover:bg-[#1E2128] transition cursor-pointer">
+                            <span class="font-en text-xs font-extrabold text-[#93C5FD]" dir="ltr">Promo Packages</span>
+                            <span id="bk_promoSummaryBadge" class="text-[11px] font-bold text-[#9CA3AF] truncate max-w-[55%]">لم يتم الاختيار</span>
                         </button>
-                        <div id="bk_promoPackagesPanel" class="hidden pt-2 border-t border-[#2E3340]">
-                            <div id="bk_promoPackageSelect" class="flex flex-col gap-1.5"></div>
+                        <div id="bk_promoPackagesPanel" class="hidden p-2.5 border-t border-[#2E3340] space-y-1.5">
+                            <div id="bk_promoPackageSelect" class="space-y-1.5"></div>
                         </div>
                     </div>
 
-                    <!-- 4. Add-ons Dropdown -->
-                    <div class="bg-[#16181D] border border-[#2E3340] rounded-xl p-3 space-y-2">
+                    <div class="rounded-xl bg-[#16181D] border border-[#2E3340] overflow-hidden">
                         <button type="button" data-bk-cat-trigger="addons" aria-expanded="false"
-                            class="w-full flex items-center justify-between gap-2 text-right py-1 cursor-pointer">
-                            <span class="text-xs sm:text-sm font-extrabold text-[#93C5FD]">الإضافات (Add-ons)</span>
-                            <span class="flex items-center gap-1.5 min-w-0">
-                                <span id="bk_addonsSummaryBadge" class="text-xs font-bold text-white truncate max-w-[190px]">لم يتم الاختيار</span>
-                                <span id="bk_addonsChevron" class="text-xs text-[#9CA3AF] shrink-0">▾</span>
-                            </span>
+                            class="w-full px-3 py-2.5 flex items-center justify-between gap-2 text-right hover:bg-[#1E2128] transition cursor-pointer">
+                            <span class="font-en text-xs font-extrabold text-[#FBBF24]" dir="ltr">Add-ons (الإضافات)</span>
+                            <span id="bk_addonsSummaryBadge" class="text-[11px] font-bold text-[#9CA3AF] truncate max-w-[55%]">لم يتم الاختيار</span>
                         </button>
-                        <div id="bk_addonsPanel" class="hidden pt-2 border-t border-[#2E3340]">
-                            <div id="bk_addonsChecklist" class="flex flex-col gap-1.5"></div>
+                        <div id="bk_addonsPanel" class="hidden p-2.5 border-t border-[#2E3340] space-y-1.5">
+                            <div id="bk_addonsChecklist" class="space-y-1.5"></div>
                         </div>
                     </div>
                 </div>
 
-                <div class="grid grid-cols-3 gap-2">
+                <div class="grid grid-cols-3 gap-2 pt-1">
                     <div>
-                        <label for="bk_total" class="block text-xs font-bold text-[#9CA3AF] mb-1">الإجمالي (EGP)</label>
-                        <input type="number" id="bk_total" min="0" required class="booking-modal-field w-full py-2 px-2.5 text-sm tabular-price font-extrabold">
+                        <label class="block text-[11px] font-extrabold text-[#D1D5DB] mb-1">الإجمالي (EGP)</label>
+                        <input type="number" id="bk_total" min="0" step="50" required class="booking-modal-field w-full py-2 px-2.5 text-xs sm:text-sm tabular-price font-black" dir="ltr">
                     </div>
                     <div>
-                        <label for="bk_paid" class="block text-xs font-bold text-[#9CA3AF] mb-1">العربون (EGP)</label>
-                        <input type="number" id="bk_paid" min="0" value="1000" required class="booking-modal-field w-full py-2 px-2.5 text-sm tabular-price font-extrabold">
+                        <label class="block text-[11px] font-extrabold text-[#10B981] mb-1">المدفوع (EGP)</label>
+                        <input type="number" id="bk_paid" min="0" step="50" required class="booking-modal-field w-full py-2 px-2.5 text-xs sm:text-sm tabular-price font-black" dir="ltr">
                     </div>
                     <div>
-                        <span class="block text-xs font-bold text-[#9CA3AF] mb-1">المتبقي</span>
-                        <div id="bk_remainingPreview" class="py-2 px-2.5 rounded-xl bg-[#14171D] border border-[#2A2F3A] text-sm tabular-price font-extrabold text-[#3B82F6]">0 EGP</div>
+                        <label class="block text-[11px] font-extrabold text-[#60A5FA] mb-1">المتبقي</label>
+                        <div id="bk_remainingPreview" class="booking-modal-field w-full py-2 px-2.5 text-xs sm:text-sm tabular-price font-black text-[#60A5FA] flex items-center" dir="ltr">0 EGP</div>
                     </div>
                 </div>
 
-                <div>
-                    <label for="bk_notes" class="block text-xs font-bold text-[#9CA3AF] mb-1">ملاحظات</label>
-                    <textarea id="bk_notes" rows="2" class="booking-modal-field w-full py-2 px-3 text-sm"></textarea>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <div>
+                        <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">طريقة الدفع</label>
+                        <select id="bk_paymentMethod" class="booking-modal-field w-full py-2 px-3 text-xs sm:text-sm font-extrabold">
+                            <option value="نقدي">نقدي (Cash)</option>
+                            <option value="فودافون كاش">فودافون كاش</option>
+                            <option value="إنستاباي">إنستاباي (InstaPay)</option>
+                            <option value="تحويل بنكي">تحويل بنكي</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">ملاحظات إضافية</label>
+                        <input type="text" id="bk_notes" placeholder="أي ملاحظات خاصة بالحجز..." class="booking-modal-field w-full py-2 px-3 text-xs sm:text-sm font-bold">
+                    </div>
                 </div>
 
-                <div class="flex justify-end gap-2 pt-2 border-t border-[#2E3340]">
+                <div class="flex items-center justify-end gap-2 pt-2 border-t border-[#2E3340]">
                     <button type="button" data-close-modal="modal_booking" class="btn-dark-pill px-4 py-2 text-xs font-bold cursor-pointer">إلغاء</button>
                     <button type="submit" class="btn-blue-primary px-5 py-2 text-xs sm:text-sm cursor-pointer">حفظ الحجز</button>
                 </div>
@@ -1224,12 +1219,12 @@
     </div>
 
     <!-- ======================================================================= -->
-    <!-- MODAL 2: ADD / EDIT PACKAGE OR ADD-ON (#modal_catalog_item)             -->
+    <!-- MODAL 2: ADD / EDIT CATALOG ITEM (#modal_catalog_item)                  -->
     <!-- ======================================================================= -->
     <div id="modal_catalog_item" class="hidden fixed inset-0 z-50 modal-overlay flex items-center justify-center p-3 overflow-y-auto">
         <div class="modal-card w-full max-w-md p-4 sm:p-5 space-y-3.5 my-auto">
             <div class="flex items-center justify-between pb-2.5 border-b border-[#2E3340]">
-                <h3 id="modalCatalogItemHeading" class="text-base font-black text-white">إضافة باكدج / إضافة جديدة</h3>
+                <h3 id="modalCatalogItemHeading" class="text-base font-black text-white">إضافة باكيدج / إضافة</h3>
                 <button type="button" data-close-modal="modal_catalog_item" class="w-8 h-8 rounded-lg bg-[#16181D] border border-[#2E3340] text-[#9CA3AF] hover:text-white font-bold cursor-pointer">✕</button>
             </div>
 
@@ -1238,8 +1233,8 @@
                 <input type="hidden" id="cat_item_orig_is_addon" value="0">
 
                 <div>
-                    <label for="cat_item_category" class="block text-xs font-bold text-[#9CA3AF] mb-1">القسم *</label>
-                    <select id="cat_item_category" class="studio-input w-full py-2 px-3 text-sm font-en font-bold" dir="ltr">
+                    <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">القسم</label>
+                    <select id="cat_item_category" class="studio-input w-full py-2 px-3 text-xs sm:text-sm font-extrabold" dir="ltr">
                         <option value="Photo Packages">Photo Packages (Wedding)</option>
                         <option value="Engagement Packages">Engagement Packages</option>
                         <option value="Promo Packages">Promo Packages</option>
@@ -1247,28 +1242,33 @@
                     </select>
                 </div>
 
-                <div>
-                    <label for="cat_item_name" class="block text-xs font-bold text-[#9CA3AF] mb-1">الاسم *</label>
-                    <input type="text" id="cat_item_name" required placeholder="مثال: Package 4 أو باكدج تصوير حفلة الخطوبة" class="studio-input w-full py-2 px-3 text-sm">
-                </div>
-
-                <div class="grid grid-cols-2 gap-2.5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                     <div>
-                        <label for="cat_item_badge" class="block text-xs font-bold text-[#9CA3AF] mb-1">الوصف المختصر / المدة</label>
-                        <input type="text" id="cat_item_badge" placeholder="full day / session only" class="studio-input w-full py-2 px-3 text-sm">
+                        <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">اسم الباكيدج / الإضافة *</label>
+                        <input type="text" id="cat_item_name" required placeholder="مثال: Package 5" class="studio-input w-full py-2 px-3 text-xs sm:text-sm font-bold">
                     </div>
                     <div>
-                        <label for="cat_item_price" class="block text-xs font-bold text-[#9CA3AF] mb-1">السعر (EGP) *</label>
-                        <input type="number" id="cat_item_price" required min="0" step="50" class="studio-input w-full py-2 px-3 text-sm tabular-price font-extrabold">
+                        <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">الوصف الفرعي (Badge)</label>
+                        <input type="text" id="cat_item_badge" placeholder="مثال: Full Day" class="studio-input w-full py-2 px-3 text-xs sm:text-sm font-bold" dir="ltr">
                     </div>
                 </div>
 
                 <div>
-                    <label for="cat_item_details" class="block text-xs font-bold text-[#9CA3AF] mb-1">التفاصيل والمحتويات *</label>
-                    <textarea id="cat_item_details" rows="3" required placeholder="اكتب كافة محتويات الباكدج..." class="studio-input w-full py-2 px-3 text-sm"></textarea>
+                    <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">السعر (EGP) *</label>
+                    <input type="number" id="cat_item_price" required min="0" step="50" placeholder="6000" class="studio-input w-full py-2 px-3 text-xs sm:text-sm tabular-price font-black" dir="ltr">
                 </div>
 
-                <div class="flex justify-end gap-2 pt-2 border-t border-[#2E3340]">
+                <div>
+                    <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">تفاصيل الباكيدج (English)</label>
+                    <textarea id="cat_item_details" rows="2" placeholder="Photo Session • Album 30x80 + Tabluo 50x70" class="studio-input w-full py-2 px-3 text-xs sm:text-sm font-bold" dir="ltr"></textarea>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-extrabold text-[#93C5FD] mb-1">الترجمة بالعربي (تفاصيل الباكيدج بالعربية)</label>
+                    <textarea id="cat_item_details_ar" rows="2" placeholder="فوتو سيشن • صور غير محدودة • ألبوم 30×80 + تابلوه 50×70" class="studio-input w-full py-2 px-3 text-xs sm:text-sm font-bold" dir="rtl"></textarea>
+                </div>
+
+                <div class="flex items-center justify-end gap-2 pt-2 border-t border-[#2E3340]">
                     <button type="button" data-close-modal="modal_catalog_item" class="btn-dark-pill px-4 py-2 text-xs font-bold cursor-pointer">إلغاء</button>
                     <button type="submit" class="btn-blue-primary px-5 py-2 text-xs sm:text-sm cursor-pointer">حفظ</button>
                 </div>
@@ -1277,10 +1277,10 @@
     </div>
 
     <!-- ======================================================================= -->
-    <!-- MODAL 3: CREATE / EDIT OFFER (#modal_offer)                             -->
+    <!-- MODAL 3: ADD / EDIT OFFER (#modal_offer)                                -->
     <!-- ======================================================================= -->
     <div id="modal_offer" class="hidden fixed inset-0 z-50 modal-overlay flex items-center justify-center p-3 overflow-y-auto">
-        <div class="modal-card w-full max-w-md p-4 sm:p-5 space-y-3.5 my-auto">
+        <div class="modal-card w-full max-w-lg p-4 sm:p-5 space-y-3.5 my-auto">
             <div class="flex items-center justify-between pb-2.5 border-b border-[#2E3340]">
                 <h3 id="modalOfferHeading" class="text-base font-black text-white">إنشاء عرض خصم جديد</h3>
                 <button type="button" data-close-modal="modal_offer" class="w-8 h-8 rounded-lg bg-[#16181D] border border-[#2E3340] text-[#9CA3AF] hover:text-white font-bold cursor-pointer">✕</button>
@@ -1288,170 +1288,113 @@
 
             <form id="form_offer" class="space-y-3">
                 <input type="hidden" id="off_id">
-                <input type="hidden" id="off_specificDatesInput" value="">
-                <input type="hidden" id="off_expiresAtInput" value="">
+                <input type="hidden" id="off_expiresAtInput">
+                <input type="hidden" id="off_specificDatesInput">
 
                 <div>
-                    <label for="off_title" class="block text-xs font-bold text-[#9CA3AF] mb-1">عنوان العرض *</label>
-                    <input type="text" id="off_title" required placeholder="مثال: عرض الأيام المميزة" class="studio-input w-full py-2 px-3 text-sm">
+                    <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">عنوان العرض *</label>
+                    <input type="text" id="off_title" required placeholder="مثال: عرض خاص لفترة محدودة" class="studio-input w-full py-2 px-3 text-xs sm:text-sm font-bold">
                 </div>
 
-                <div>
-                    <label for="off_durationType" class="block text-xs font-bold text-[#9CA3AF] mb-1">نوع العرض</label>
-                    <select id="off_durationType" class="studio-input w-full py-2 px-3 text-sm font-bold">
-                        <option value="specific_days">عرض عادي (أيام محددة)</option>
-                        <option value="countdown_days">عرض بعد تنازلي</option>
-                        <option value="weekly">عرض أسبوعي</option>
-                        <option value="monthly">شهري (طول الشهر حتى نهاية الشهر)</option>
-                        <option value="annual">سنوي (طول السنة)</option>
-                    </select>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <div>
+                        <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">نوع مدة العرض</label>
+                        <select id="off_durationType" class="studio-input w-full py-2 px-3 text-xs sm:text-sm font-extrabold">
+                            <option value="countdown_days">عد تنازلي بالأيام</option>
+                            <option value="specific_days">أيام / تواريخ محددة</option>
+                            <option value="weekly">عرض أسبوعي</option>
+                            <option value="monthly">عرض شهري</option>
+                            <option value="annual">عرض سنوي</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">طريقة العرض</label>
+                        <select id="off_displayMode" class="studio-input w-full py-2 px-3 text-xs sm:text-sm font-extrabold">
+                            <option value="top_only">شريط علوي أعلى الباكدجات فقط</option>
+                            <option value="top_and_cards">شريط علوي + شريط على بطاقات الباكدجات</option>
+                        </select>
+                    </div>
                 </div>
 
-                <div id="off_countdownDaysSection" class="hidden bg-[#16181D] border border-[#F59E0B]/45 rounded-xl p-3 space-y-1.5">
-                    <label for="off_countdownDaysInput" class="block text-xs font-extrabold text-[#FBBF24]">تحديد عدد أيام العد التنازلي *</label>
-                    <input type="number" id="off_countdownDaysInput" min="1" step="1" value="2" placeholder="مثال: 1 أو 2 أو 3 أو 5"
-                        class="studio-input w-full py-2 px-3 text-sm tabular-price font-extrabold" dir="ltr">
-                    <div id="off_countdownPreviewText" class="text-[11px] font-bold text-[#D1D5DB]"></div>
+                <div id="off_countdownDaysSection" class="bg-[#16181D] border border-[#2E3340] rounded-xl p-3 space-y-1.5">
+                    <label class="block text-xs font-extrabold text-[#FBBF24]">مدة العد التنازلي (بالأيام)</label>
+                    <input type="number" id="off_countdownDaysInput" min="1" max="365" value="3" class="studio-input w-full py-1.5 px-3 text-xs sm:text-sm tabular-price font-black" dir="ltr">
+                    <div id="off_countdownPreviewText" class="text-[11px] text-[#9CA3AF] font-bold"></div>
                 </div>
+
+                <div id="off_specificDaysSection" class="hidden bg-[#16181D] border border-[#2E3340] rounded-xl p-3 space-y-2">
+                    <div class="flex items-center justify-between gap-2">
+                        <label class="text-xs font-extrabold text-[#93C5FD]">أيام الشهر (مثال: 1, 15, 30)</label>
+                        <button type="button" id="openOfferCalendarPickerBtn" class="btn-dark-pill px-2.5 py-1 text-[11px] font-bold text-[#FBBF24] cursor-pointer">اختيار من التقويم</button>
+                    </div>
+                    <input type="text" id="off_daysInput" placeholder="1, 15, 20" class="studio-input w-full py-1.5 px-3 text-xs tabular-price font-bold" dir="ltr">
+                    <div id="off_selectedDatesSummary" class="flex flex-wrap gap-1 text-[11px]"></div>
+                </div>
+
+                <div id="off_countdownInfoBox" class="hidden bg-[#16181D] border border-[#2E3340] rounded-xl p-2.5 text-xs text-[#93C5FD] font-bold"></div>
 
                 <div class="grid grid-cols-2 gap-2.5">
                     <div>
-                        <label for="off_discountType" class="block text-xs font-bold text-[#9CA3AF] mb-1">نوع الخصم</label>
-                        <select id="off_discountType" class="studio-input w-full py-2 px-3 text-sm font-bold">
+                        <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">نوع الخصم</label>
+                        <select id="off_discountType" class="studio-input w-full py-2 px-3 text-xs sm:text-sm font-extrabold">
                             <option value="fixed">مبلغ ثابت (EGP)</option>
                             <option value="percent">نسبة مئوية (%)</option>
                         </select>
                     </div>
                     <div>
-                        <label for="off_discountValue" class="block text-xs font-bold text-[#9CA3AF] mb-1">قيمة الخصم *</label>
-                        <input type="number" id="off_discountValue" required min="1" value="500" class="studio-input w-full py-2 px-3 text-sm tabular-price font-extrabold">
+                        <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">قيمة الخصم *</label>
+                        <input type="number" id="off_discountValue" required min="0" step="10" value="1000" class="studio-input w-full py-2 px-3 text-xs sm:text-sm tabular-price font-black" dir="ltr">
                     </div>
                 </div>
-
-                <div id="off_specificDaysSection">
-                    <div class="flex items-center justify-between gap-2 mb-1">
-                        <label for="off_daysInput" class="block text-xs font-bold text-[#9CA3AF]">أيام العرض (أرقام 1-31 أو من التقويم)</label>
-                        <button type="button" id="openOfferCalendarPickerBtn"
-                            class="btn-dark-pill px-2.5 py-1 text-[11px] font-extrabold text-[#93C5FD] flex items-center gap-1 cursor-pointer">
-                            <span>📅 التقويم</span>
-                        </button>
-                    </div>
-                    <input type="text" id="off_daysInput" placeholder="مثال: 5, 15, 25 (اتركه فارغاً لكل الأيام)" class="studio-input w-full py-2 px-3 text-sm tabular-price" dir="ltr">
-                    <div id="off_selectedDatesSummary" class="flex flex-wrap gap-1.5 pt-1.5 text-[11px] font-bold text-[#D1D5DB]"></div>
-                </div>
-
-                <div id="off_countdownInfoBox" class="hidden p-2.5 rounded-xl bg-[#16181D] border border-[#F59E0B]/50 text-xs font-extrabold text-[#FBBF24]"></div>
 
                 <div>
-                    <label for="off_displayMode" class="block text-xs font-bold text-[#9CA3AF] mb-1">مكان ظهور العرض</label>
-                    <select id="off_displayMode" class="studio-input w-full py-2 px-3 text-sm font-bold">
-                        <option value="top_only">يظهر في الأعلى فقط (على باكدجات الفوتو فقط دون ظهور شريط على البطاقات)</option>
-                        <option value="top_and_cards">يظهر في الأعلى وعلى بطاقات الباكدجات المحددة</option>
-                    </select>
+                    <label class="block text-xs font-extrabold text-[#D1D5DB] mb-1">الباكدجات المشمولة في العرض</label>
+                    <div id="off_packagesChecklist" class="max-h-40 overflow-y-auto bg-[#16181D] border border-[#2E3340] rounded-xl p-2 space-y-1"></div>
                 </div>
 
-                <div class="bg-[#16181D] border border-[#2E3340] rounded-xl p-3 space-y-1.5">
-                    <div class="text-xs font-bold text-[#93C5FD]">اختر الباكدجات والإضافات المشمولة في العرض:</div>
-                    <div id="off_packagesChecklist" class="max-h-40 overflow-y-auto space-y-1 pr-1"></div>
-                </div>
-
-                <label class="flex items-center gap-2 text-xs font-bold text-white cursor-pointer">
-                    <input type="checkbox" id="off_active" checked class="w-4 h-4 accent-[#2D6BFF]">
+                <label class="flex items-center gap-2 text-xs font-extrabold text-white cursor-pointer">
+                    <input type="checkbox" id="off_active" checked class="accent-[#2D6BFF]">
                     <span>تفعيل العرض الآن</span>
                 </label>
 
-                <div class="flex justify-end gap-2 pt-2 border-t border-[#2E3340]">
+                <div class="flex items-center justify-end gap-2 pt-2 border-t border-[#2E3340]">
                     <button type="button" data-close-modal="modal_offer" class="btn-dark-pill px-4 py-2 text-xs font-bold cursor-pointer">إلغاء</button>
-                    <button type="submit" class="px-5 py-2 rounded-xl bg-[#8E0B1E] hover:bg-[#740818] border border-[#F59E0B] text-[#FFD54F] text-xs sm:text-sm font-black cursor-pointer">حفظ العرض</button>
+                    <button type="submit" class="btn-blue-primary px-5 py-2 text-xs sm:text-sm cursor-pointer">حفظ العرض</button>
                 </div>
             </form>
         </div>
     </div>
 
     <!-- ======================================================================= -->
-    <!-- MODAL 3B: OFFER CALENDAR DATE PICKER (#modal_offer_calendar)            -->
+    <!-- MODAL 4: OFFER CALENDAR PICKER (#modal_offer_calendar)                  -->
     <!-- ======================================================================= -->
     <div id="modal_offer_calendar" class="hidden fixed inset-0 z-[60] modal-overlay flex items-center justify-center p-3 overflow-y-auto">
-        <div class="modal-card w-full max-w-md p-4 sm:p-5 space-y-3.5 my-auto border-[#3B82F6]/50">
-            <div class="flex items-center justify-between pb-2.5 border-b border-[#2E3340]">
-                <h3 class="text-base font-black text-white">تحديد أيام العرض من التقويم</h3>
-                <button type="button" data-close-modal="modal_offer_calendar" class="w-8 h-8 rounded-lg bg-[#16181D] border border-[#2E3340] text-[#9CA3AF] hover:text-white font-bold cursor-pointer">✕</button>
+        <div class="modal-card w-full max-w-sm p-4 space-y-3 my-auto">
+            <div class="flex items-center justify-between pb-2 border-b border-[#2E3340]">
+                <h3 class="text-sm font-black text-white">تحديد تواريخ العرض</h3>
+                <button type="button" data-close-modal="modal_offer_calendar" class="w-7 h-7 rounded-lg bg-[#16181D] border border-[#2E3340] text-[#9CA3AF] hover:text-white font-bold cursor-pointer">✕</button>
             </div>
-
-            <div class="flex items-center justify-between gap-2">
-                <button type="button" id="offerCalPrevMonthBtn" class="btn-dark-pill px-3 py-1.5 text-xs font-extrabold cursor-pointer">◀ السابق</button>
-                <span id="offerCalMonthLabel" class="tabular-price text-sm font-extrabold text-[#93C5FD]">2026-12</span>
-                <button type="button" id="offerCalNextMonthBtn" class="btn-dark-pill px-3 py-1.5 text-xs font-extrabold cursor-pointer">التالي ▶</button>
+            <div class="flex items-center justify-between">
+                <button type="button" id="offerCalPrevMonthBtn" class="btn-dark-pill px-2.5 py-1 text-xs font-bold cursor-pointer">◀</button>
+                <span id="offerCalMonthLabel" class="tabular-price text-xs font-black text-[#93C5FD]"></span>
+                <button type="button" id="offerCalNextMonthBtn" class="btn-dark-pill px-2.5 py-1 text-xs font-bold cursor-pointer">▶</button>
             </div>
-
-            <div class="grid grid-cols-7 gap-1 text-center text-[11px] font-bold text-[#9CA3AF]">
-                <div>سبت</div>
-                <div>أحد</div>
-                <div>إثنين</div>
-                <div>ثلاثاء</div>
-                <div>أربعاء</div>
-                <div>خميس</div>
-                <div>جمعة</div>
-            </div>
-
-            <div id="offerCalDaysGrid" class="grid grid-cols-7 gap-1.5"></div>
-
-            <div class="bg-[#16181D] border border-[#2E3340] rounded-xl p-2.5 space-y-1.5">
-                <div class="flex items-center justify-between">
-                    <span class="text-[11px] font-bold text-[#9CA3AF]">الأيام المحددة حالياً:</span>
-                    <button type="button" id="offerCalClearAllBtn" class="text-[11px] font-extrabold text-rose-300 hover:text-rose-200 cursor-pointer">مسح الكل</button>
-                </div>
-                <div id="offerCalPickedChips" class="flex flex-wrap gap-1.5 min-h-[22px] text-[11px] font-bold"></div>
-            </div>
-
-            <div class="flex justify-end gap-2 pt-2 border-t border-[#2E3340]">
-                <button type="button" data-close-modal="modal_offer_calendar" class="btn-dark-pill px-4 py-2 text-xs font-bold cursor-pointer">إلغاء</button>
-                <button type="button" id="offerCalApplyBtn" class="btn-blue-primary px-5 py-2 text-xs sm:text-sm cursor-pointer">تأكيد الأيام</button>
+            <div id="offerCalDaysGrid" class="grid grid-cols-7 gap-1"></div>
+            <div id="offerCalPickedChips" class="flex flex-wrap gap-1 text-[11px]"></div>
+            <div class="flex items-center justify-between pt-2 border-t border-[#2E3340]">
+                <button type="button" id="offerCalClearAllBtn" class="btn-dark-pill px-3 py-1.5 text-xs font-bold text-rose-300 cursor-pointer">مسح الكل</button>
+                <button type="button" id="offerCalApplyBtn" class="btn-blue-primary px-4 py-1.5 text-xs cursor-pointer">تأكيد التواريخ</button>
             </div>
         </div>
     </div>
 
     <!-- ======================================================================= -->
-    <!-- MODAL 4: ADD EXPENSE (#modal_expense)                                   -->
-    <!-- ======================================================================= -->
-    <div id="modal_expense" class="hidden fixed inset-0 z-50 modal-overlay flex items-center justify-center p-3 overflow-y-auto">
-        <div class="modal-card w-full max-w-md p-4 sm:p-5 space-y-3.5 my-auto">
-            <div class="flex items-center justify-between pb-2.5 border-b border-[#2E3340]">
-                <h3 class="text-base font-black text-white">إضافة مصروف جديد</h3>
-                <button type="button" data-close-modal="modal_expense" class="w-8 h-8 rounded-lg bg-[#16181D] border border-[#2E3340] text-[#9CA3AF] hover:text-white font-bold cursor-pointer">✕</button>
-            </div>
-
-            <form id="form_expense" class="space-y-3">
-                <div>
-                    <label for="exp_title" class="block text-xs font-bold text-[#9CA3AF] mb-1">بيان المصروف *</label>
-                    <input type="text" id="exp_title" required placeholder="مثال: طباعة ألبومات ديجيتال" class="studio-input w-full py-2 px-3 text-sm">
-                </div>
-                <div class="grid grid-cols-2 gap-2.5">
-                    <div>
-                        <label for="exp_amount" class="block text-xs font-bold text-[#9CA3AF] mb-1">المبلغ (EGP) *</label>
-                        <input type="number" id="exp_amount" required min="1" class="studio-input w-full py-2 px-3 text-sm tabular-price font-extrabold">
-                    </div>
-                    <div>
-                        <label for="exp_date" class="block text-xs font-bold text-[#9CA3AF] mb-1">التاريخ *</label>
-                        <input type="date" id="exp_date" required class="studio-input w-full py-2 px-3 text-sm tabular-price">
-                    </div>
-                </div>
-
-                <div class="flex justify-end gap-2 pt-2 border-t border-[#2E3340]">
-                    <button type="button" data-close-modal="modal_expense" class="btn-dark-pill px-4 py-2 text-xs font-bold cursor-pointer">إلغاء</button>
-                    <button type="submit" class="btn-blue-primary px-5 py-2 text-xs sm:text-sm cursor-pointer">حفظ المصروف</button>
-                </div>
-            </form>
-        </div>
-    </div>
-
-    <!-- ======================================================================= -->
-    <!-- MODAL 5: PNG RECEIPT EXPORT (#modal_receipt)                            -->
+    <!-- MODAL 5: JPG PHOTO RECEIPT EXPORT (#modal_receipt)                      -->
     <!-- ======================================================================= -->
     <div id="modal_receipt" class="hidden fixed inset-0 z-50 modal-overlay flex items-center justify-center p-3 overflow-y-auto">
         <div class="modal-card w-full max-w-md p-4 space-y-3 my-auto text-center">
             <div class="flex items-center justify-between pb-2 border-b border-[#2E3340]">
-                <h3 class="text-base font-black text-white">إيصال الحجز الرسمي (PNG)</h3>
+                <h3 class="text-base font-black text-white">إيصال الحجز (صورة فوتو JPG)</h3>
                 <button type="button" data-close-modal="modal_receipt" class="w-8 h-8 rounded-lg bg-[#16181D] border border-[#2E3340] text-[#9CA3AF] hover:text-white font-bold cursor-pointer">✕</button>
             </div>
             <div class="bg-[#16181D] p-2 rounded-xl border border-[#2E3340] flex justify-center">
@@ -1460,10 +1403,10 @@
             <canvas id="receiptExportCanvas" class="hidden"></canvas>
             <div class="grid grid-cols-2 gap-2">
                 <button type="button" id="downloadReceiptBtn" class="btn-blue-primary py-2.5 px-3 text-xs font-black cursor-pointer">
-                    حفظ صورة الإيصال (PNG)
+                    حفظ صورة الإيصال (JPG)
                 </button>
                 <button type="button" id="shareReceiptWhatsappBtn" class="py-2.5 px-3 rounded-xl bg-[#10B981] hover:bg-[#059669] text-[#121418] text-xs font-black cursor-pointer">
-                    إرسال واتساب للعريس
+                    إرسال صورة الإيصال واتساب
                 </button>
             </div>
         </div>
@@ -1651,7 +1594,7 @@
                     },
                     shareConfig: {
                         packagesPhone: '',
-                        packagesPreMessage: 'ادخل على اللينك لتصفح الباكدجات والتفاصيل:'
+                        packagesPreMessage: 'ادخل على اللينك للباكيدجات والتفاصيل:'
                     },
                     packages: [
                         {
@@ -1660,7 +1603,8 @@
                             name: 'Package 1',
                             badge: 'Session Only',
                             price: 6000,
-                            details: 'Photo Session Unlimited Photos • Album 30x80 + Tabluo 50x70'
+                            details: 'Photo Session Unlimited Photos • Album 30x80 + Tabluo 50x70',
+                            detailsAr: 'فوتو سيشن • عدد صور غير محدود • ألبوم 30×80 + تابلوه 50×70'
                         },
                         {
                             id: 'pkg_photo_2',
@@ -1668,7 +1612,8 @@
                             name: 'Package 2',
                             badge: 'Half Day',
                             price: 8000,
-                            details: 'Photo Session • Party Coverage • Unlimited Photos • Album 30x80 + Tabluo 50x70'
+                            details: 'Photo Session • Party Coverage • Unlimited Photos • Album 30x80 + Tabluo 50x70',
+                            detailsAr: 'فوتو سيشن • تغطية القاعة أو الفرح • عدد صور غير محدود • ألبوم 30×80 + تابلوه 50×70'
                         },
                         {
                             id: 'pkg_photo_3',
@@ -1676,15 +1621,17 @@
                             name: 'Package 3',
                             badge: 'Full Day',
                             price: 15000,
-                            details: 'Preparations (Makeup & Accessories ) • Photo Session • Party Coverage • Unlimited Photos • Album 30x80 + Tabluo 50x70'
+                            details: 'Preparations (Makeup & Accessories ) • Photo Session • Party Coverage • Unlimited Photos • Album 30x80 + Tabluo 50x70',
+                            detailsAr: ''
                         },
                         {
                             id: 'pkg_photo_4',
                             category: 'Photo Packages',
                             name: 'Package 4',
                             badge: 'Full Day VIP',
-                            price: 20000,
-                            details: 'Preparations (Makeup & Accessories ) • Photo Session • Party Coverage • Unlimited Photos • Album 30x80 + Tabluo 50x70 • promo Video Full Day'
+                            price: 23000,
+                            details: 'Preparations (Makeup & Accessories ) • Photo Session • Party Coverage • Unlimited Photos • Album 30x80 + Tabluo 50x70 • promo Video Full Day • Media coverage',
+                            detailsAr: ''
                         },
                         {
                             id: 'pkg_promo_1',
@@ -1692,7 +1639,8 @@
                             name: 'Promo Video - Session',
                             badge: '',
                             price: 3500,
-                            details: 'Promo Video Coverage - Session'
+                            details: 'Promo Video Coverage - Session',
+                            detailsAr: ''
                         },
                         {
                             id: 'pkg_promo_2',
@@ -1700,7 +1648,8 @@
                             name: 'Promo Video - Half Day',
                             badge: '',
                             price: 4500,
-                            details: 'Promo Video Coverage - Half Day'
+                            details: 'Promo Video Coverage - Half Day',
+                            detailsAr: ''
                         },
                         {
                             id: 'pkg_promo_3',
@@ -1708,7 +1657,8 @@
                             name: 'Promo Video - Full Day',
                             badge: '',
                             price: 5500,
-                            details: 'Promo Video Coverage - Full Day'
+                            details: 'Promo Video Coverage - Full Day',
+                            detailsAr: ''
                         },
                         {
                             id: 'pkg_promo_4',
@@ -1716,7 +1666,8 @@
                             name: 'Media Coverage',
                             badge: '',
                             price: 3000,
-                            details: 'Social Media & Reels Coverage'
+                            details: 'Social Media & Reels Coverage',
+                            detailsAr: ''
                         }
                     ],
                     addons: [
@@ -1726,7 +1677,8 @@
                             name: 'Party Coverage',
                             badge: '',
                             price: 1500,
-                            details: 'تصوير القاعة او الفرح'
+                            details: 'تصوير القاعة او الفرح',
+                            detailsAr: ''
                         },
                         {
                             id: 'addon_2',
@@ -1734,7 +1686,8 @@
                             name: 'تصوير كتب الكتاب',
                             badge: '',
                             price: 1200,
-                            details: 'تصوير حفلة كتب الكتاب ساعتين'
+                            details: 'تصوير حفلة كتب الكتاب ساعتين',
+                            detailsAr: ''
                         },
                         {
                             id: 'addon_3',
@@ -1742,7 +1695,8 @@
                             name: 'تصوير الاكليل',
                             badge: '',
                             price: 1200,
-                            details: 'تصوير الاكليل في الكنيسة ساعة'
+                            details: 'تصوير الاكليل في الكنيسة ساعة',
+                            detailsAr: ''
                         }
                     ],
                     offers: [
@@ -1754,80 +1708,15 @@
                             countdownDays: 3,
                             expiresAt: new Date(Date.now() + (3 * 24 * 60 * 60 * 1000)).toISOString(),
                             discountType: 'fixed',
-                            discountValue: 500,
+                            discountValue: 1000,
                             targetPackageIds: ['pkg_photo_1', 'pkg_photo_2', 'pkg_photo_3', 'pkg_photo_4'],
                             activeDays: [],
                             specificDates: [],
                             active: true
                         }
                     ],
-                    bookings: [
-                        {
-                            id: 'bk_1',
-                            groomName: 'أحمد محمود السعيد',
-                            brideName: 'ندى طارق',
-                            phone: '01012345678',
-                            altPhone: '01122334455',
-                            date: shiftDateFromToday(2),
-                            photoLocation: 'قاعة اللوتس - طنطا',
-                            packageId: 'pkg_photo_3',
-                            packageIds: ['pkg_photo_3'],
-                            addonIds: ['addon_2'],
-                            total: 15700,
-                            paid: 5000,
-                            status: 'مؤكد',
-                            paymentMethod: 'فودافون كاش',
-                            notes: 'تجهيزات الفندق الساعة 2 ظهراً + سيشن خارجي قبل القاعة'
-                        },
-                        {
-                            id: 'bk_2',
-                            groomName: 'محمد عادل حسن',
-                            brideName: 'سارة إبراهيم',
-                            phone: '01098765432',
-                            altPhone: '',
-                            date: shiftDateFromToday(12),
-                            photoLocation: 'فيلا الياسمين - طنطا',
-                            packageId: 'pkg_photo_2',
-                            packageIds: ['pkg_photo_2'],
-                            addonIds: [],
-                            total: 7500,
-                            paid: 2000,
-                            status: 'معلق',
-                            paymentMethod: 'نقدي',
-                            notes: 'في انتظار تأكيد ميعاد السيشن النهائي'
-                        },
-                        {
-                            id: 'bk_3',
-                            groomName: 'كريم وليد عبد الرحمن',
-                            brideName: 'مريم أشرف',
-                            phone: '01234567890',
-                            altPhone: '',
-                            date: currentMonthKey + '-05',
-                            photoLocation: 'نادي المعلمين - طنطا',
-                            packageId: 'pkg_photo_1',
-                            packageIds: ['pkg_photo_1'],
-                            addonIds: [],
-                            total: 6000,
-                            paid: 6000,
-                            status: 'منتهي',
-                            paymentMethod: 'تحويل بنكي',
-                            notes: 'تم تسليم الألبوم والتابلوه بالكامل'
-                        }
-                    ],
-                    expenses: [
-                        {
-                            id: 'exp_1',
-                            title: 'طباعة ألبومات وتابلوهات المعمل',
-                            amount: 1650,
-                            date: currentMonthKey + '-06'
-                        },
-                        {
-                            id: 'exp_2',
-                            title: 'صيانة عدسات وبطاريات إضافية',
-                            amount: 850,
-                            date: currentYear + '-01-15'
-                        }
-                    ]
+                    bookings: [],
+                    expenses: []
                 };
             }
 
@@ -1843,8 +1732,8 @@
                         packages: fallback.packages,
                         addons: fallback.addons,
                         offers: Array.isArray(oldParsed.offers) ? oldParsed.offers : fallback.offers,
-                        bookings: Array.isArray(oldParsed.bookings) ? oldParsed.bookings : fallback.bookings,
-                        expenses: Array.isArray(oldParsed.expenses) ? oldParsed.expenses : fallback.expenses
+                        bookings: [],
+                        expenses: []
                     };
                 } catch (e) {
                     return fallback;
@@ -1863,15 +1752,25 @@
                     var parsed = JSON.parse(raw);
                     if (!parsed || typeof parsed !== 'object') return fallback;
 
-                    return {
+                    var loadedPkgs = Array.isArray(parsed.packages) ? parsed.packages : fallback.packages;
+                    var loadedOffers = Array.isArray(parsed.offers) ? parsed.offers : fallback.offers;
+
+                    var seedIds = { 'bk_1': true, 'bk_2': true, 'bk_3': true };
+                    var loadedBookings = Array.isArray(parsed.bookings)
+                        ? parsed.bookings.filter(function (b) { return b && !seedIds[b.id]; })
+                        : [];
+
+                    var syncedState = {
                         unitCosts: Object.assign({}, fallback.unitCosts, parsed.unitCosts || {}),
                         shareConfig: Object.assign({}, fallback.shareConfig, parsed.shareConfig || {}),
-                        packages: Array.isArray(parsed.packages) ? parsed.packages : fallback.packages,
-                        addons: Array.isArray(parsed.addons) ? parsed.addons : fallback.addons,
-                        offers: Array.isArray(parsed.offers) ? parsed.offers : fallback.offers,
-                        bookings: Array.isArray(parsed.bookings) ? parsed.bookings : fallback.bookings,
-                        expenses: Array.isArray(parsed.expenses) ? parsed.expenses : fallback.expenses
+                        packages: loadedPkgs,
+                        addons: (Array.isArray(parsed.addons) && parsed.addons.length > 0) ? parsed.addons : fallback.addons,
+                        offers: loadedOffers,
+                        bookings: loadedBookings,
+                        expenses: Array.isArray(parsed.expenses) ? parsed.expenses : []
                     };
+                    localStorage.setItem(STORAGE_KEY, JSON.stringify(syncedState));
+                    return syncedState;
                 } catch (err) {
                     return fallback;
                 }
@@ -2187,7 +2086,7 @@
                 ) {
                     var expHr = o.expiresAt ? Math.floor(Date.parse(o.expiresAt) / 3600000) : 0;
                     var expB62 = expHr > 0 ? toB62(expHr) : '';
-                    var discStep = Math.round((Number(o.discountValue) || 500) / 50);
+                    var discStep = Math.round((Number(o.discountValue) || 1000) / 50);
                     var packed = (Math.min(127, Math.max(1, Number(o.countdownDays) || 3)) * 256) + Math.min(255, Math.max(0, discStep));
                     return 'd' + toB62(packed) + expB62;
                 }
@@ -2257,6 +2156,43 @@
                 return 's' + buildUltraCompactOfferCode(o);
             }
 
+            function encodeCompactPriceDiffOnly(changedItems, activeOffersList) {
+                var pricePairs = [];
+                for (var i = 0; i < changedItems.length; i++) {
+                    var row = changedItems[i];
+                    var sId = row[0];
+                    var catCode = row[1];
+                    var name = row[2];
+                    var badge = row[3];
+                    var price = Number(row[4]) || 0;
+                    var details = row[5];
+                    var detailsAr = row[6] || '';
+                    var fullId = fromShortId(sId);
+                    var defItem = null;
+                    var defs = buildDefaultRichState();
+                    var allDefs = defs.packages.concat(defs.addons);
+                    for (var k = 0; k < allDefs.length; k++) {
+                        if (allDefs[k].id === fullId) { defItem = allDefs[k]; break; }
+                    }
+                    if (!defItem || defItem.category !== (['Photo Packages', 'Engagement Packages', 'Promo Packages', 'Add-ons'][catCode]) || defItem.name !== name || (defItem.badge || '') !== badge || (defItem.details || '') !== details || (defItem.detailsAr || '') !== detailsAr) {
+                        return null;
+                    }
+                    if (sId.length === 1) {
+                        pricePairs.push(sId + toB62(price));
+                    } else {
+                        return null;
+                    }
+                }
+                var offerSeg = '0';
+                if (activeOffersList.length === 1) {
+                    var fastDef = isDefaultOfferMatch(activeOffersList);
+                    offerSeg = fastDef ? fastDef : encodeSingleOfferUltraShort(activeOffersList[0]);
+                } else if (activeOffersList.length > 1) {
+                    offerSeg = 'm' + activeOffersList.map(buildUltraCompactOfferCode).join('!');
+                }
+                return 'x' + pricePairs.join('.') + '~' + offerSeg;
+            }
+
             function buildCompactCatalogPayload() {
                 var defaults = buildDefaultRichState();
                 var defMap = {};
@@ -2275,7 +2211,7 @@
                 for (var i = 0; i < currentAll.length; i++) {
                     var cur = currentAll[i];
                     var def = defMap[cur.id];
-                    if (!isSameOrderAndIds || !def || def.name !== cur.name || def.price !== cur.price || def.badge !== cur.badge || def.details !== cur.details || def.category !== cur.category) {
+                    if (!isSameOrderAndIds || !def || def.name !== cur.name || def.price !== cur.price || (def.badge || '') !== (cur.badge || '') || (def.details || '') !== (cur.details || '') || (def.detailsAr || '') !== (cur.detailsAr || '') || def.category !== cur.category) {
                         var catCode = cur.category === 'Photo Packages' ? 0
                             : (cur.category === 'Engagement Packages' ? 1
                             : (cur.category === 'Promo Packages' ? 2 : 3));
@@ -2285,7 +2221,8 @@
                             cur.name,
                             cur.badge || '',
                             Number(cur.price) || 0,
-                            cur.details || ''
+                            cur.details || '',
+                            cur.detailsAr || ''
                         ]);
                     }
                 }
@@ -2302,6 +2239,11 @@
                         var multiCodes = activeOffersList.map(buildUltraCompactOfferCode);
                         return 'm' + multiCodes.join('!');
                     }
+                }
+
+                if (isSameOrderAndIds && changedItems.length > 0) {
+                    var ultraShortPriceOnly = encodeCompactPriceDiffOnly(changedItems, activeOffersList);
+                    if (ultraShortPriceOnly) return ultraShortPriceOnly;
                 }
 
                 var activeOffers = [];
@@ -2335,22 +2277,17 @@
             var SHARE_SHORT_TOKEN_PREFIX = 'dego_oways_short_link_map_';
             var SHARE_REVERSE_TOKEN_KEY = 'dego_oways_short_link_rev_v1';
 
-            function getOrCreateUltraShortHashToken(fullPayload) {
-                if (fullPayload === '0') return '';
+            function encodeCompactPayloadForUrl(rawPayload) {
+                if (rawPayload === '0') return '';
+                var ch = rawPayload.charAt(0);
+                if (ch === 'd' || ch === 's' || ch === 'm' || ch === 'x') {
+                    return rawPayload;
+                }
                 try {
-                    var revRaw = localStorage.getItem(SHARE_REVERSE_TOKEN_KEY);
-                    var revMap = revRaw ? JSON.parse(revRaw) : {};
-                    if (revMap && revMap[fullPayload]) {
-                        return revMap[fullPayload];
-                    }
-                    var nextIndex = Object.keys(revMap).length + 1;
-                    var shortKey = toB62(nextIndex);
-                    localStorage.setItem(SHARE_SHORT_TOKEN_PREFIX + shortKey, fullPayload);
-                    revMap[fullPayload] = shortKey;
-                    localStorage.setItem(SHARE_REVERSE_TOKEN_KEY, JSON.stringify(revMap));
-                    return shortKey;
+                    var bytes = new TextEncoder().encode(rawPayload);
+                    return 'j' + base64UrlEncodeBytes(bytes);
                 } catch (e) {
-                    return '1';
+                    return '';
                 }
             }
 
@@ -2361,8 +2298,38 @@
                 var baseUrl = origin + cleanPath;
                 var rawPayload = buildCompactCatalogPayload();
 
-                var shortToken = getOrCreateUltraShortHashToken(rawPayload);
-                callback(baseUrl + '#p' + (shortToken || ''));
+                if (rawPayload === '0') {
+                    callback(baseUrl + '#p');
+                    return;
+                }
+
+                var ch = rawPayload.charAt(0);
+                if (ch === 'd' || ch === 's' || ch === 'm' || ch === 'x') {
+                    callback(baseUrl + '#p' + rawPayload);
+                    return;
+                }
+
+                if (typeof CompressionStream !== 'undefined') {
+                    try {
+                        var cs = new CompressionStream('deflate-raw');
+                        var writer = cs.writable.getWriter();
+                        writer.write(new TextEncoder().encode(rawPayload));
+                        writer.close();
+                        new Response(cs.readable).arrayBuffer().then(function (buf) {
+                            var compressed = 'c' + base64UrlEncodeBytes(new Uint8Array(buf));
+                            var fallbackUncompressed = encodeCompactPayloadForUrl(rawPayload);
+                            var bestToken = (fallbackUncompressed && fallbackUncompressed.length <= compressed.length)
+                                ? fallbackUncompressed
+                                : compressed;
+                            callback(baseUrl + '#p' + bestToken);
+                        }).catch(function () {
+                            callback(baseUrl + '#p' + encodeCompactPayloadForUrl(rawPayload));
+                        });
+                        return;
+                    } catch (errC) {}
+                }
+
+                callback(baseUrl + '#p' + encodeCompactPayloadForUrl(rawPayload));
             }
 
             function applySharedCatalogData(decodedRaw) {
@@ -2388,7 +2355,8 @@
                             name: row[2],
                             badge: row[3],
                             price: Number(row[4]) || 0,
-                            details: row[5]
+                            details: row[5],
+                            detailsAr: row[6] || ''
                         };
                         var list = catName === 'Add-ons' ? base.addons : base.packages;
                         var idx = -1;
@@ -2543,7 +2511,7 @@
                         countdownDays: cdDays,
                         expiresAt: expHr > 0 ? new Date(expHr * 3600000).toISOString() : new Date(Date.now() + cdDays * 86400000).toISOString(),
                         discountType: 'fixed',
-                        discountValue: discVal || 500,
+                        discountValue: discVal || 1000,
                         targetPackageIds: ['pkg_photo_1', 'pkg_photo_2', 'pkg_photo_3', 'pkg_photo_4'],
                         activeDays: [],
                         specificDates: [],
@@ -2579,6 +2547,31 @@
                         onDone();
                         return;
                     } catch (errM) {
+                        onDone();
+                        return;
+                    }
+                }
+
+                if (token.charAt(0) === 'x') {
+                    try {
+                        var tildeIdx = token.indexOf('~');
+                        var pricePart = tildeIdx !== -1 ? token.slice(1, tildeIdx) : token.slice(1);
+                        var offerPart = tildeIdx !== -1 ? token.slice(tildeIdx + 1) : '0';
+                        parseSharedHashAsync(offerPart, function () {
+                            if (pricePart) {
+                                pricePart.split('.').forEach(function (pair) {
+                                    if (pair.length >= 2) {
+                                        var fullId = fromShortId(pair.charAt(0));
+                                        var newP = fromB62(pair.slice(1));
+                                        var found = findPkg(fullId);
+                                        if (found) found.price = newP;
+                                    }
+                                });
+                            }
+                            onDone();
+                        });
+                        return;
+                    } catch (errX) {
                         onDone();
                         return;
                     }
@@ -2904,13 +2897,20 @@
                                 '<div class="tabular-price text-sm sm:text-base font-black text-[#60A5FA]">' + formatMoney(disc.originalPrice) + '</div>' +
                             '</div>';
                     }
+                    var arDetailsHtml = '';
+                    if (categoryName === 'Photo Packages' && item.detailsAr && String(item.detailsAr).trim()) {
+                        arDetailsHtml = '' +
+                            '<div class="mt-2 pt-2 border-t border-[#2E3340]/80 text-right" dir="rtl">' +
+                                '<div class="text-xs sm:text-[13px] font-bold text-[#E5E7EB] leading-relaxed">' + escapeHtml(item.detailsAr) + '</div>' +
+                            '</div>';
+                    }
 
                     var adminBtnsHtml = '';
                     if (isAdminEditable) {
                         adminBtnsHtml = '' +
-                            '<div class="flex items-center gap-1.5 pt-2 mt-2 border-t border-[#2E3340]/70 justify-end">' +
-                                '<button type="button" data-edit-cat-id="' + escapeHtml(item.id) + '" class="btn-dark-pill px-2.5 py-1 text-[11px] font-bold text-[#93C5FD] cursor-pointer">تعديل</button>' +
-                                '<button type="button" data-del-cat-id="' + escapeHtml(item.id) + '" class="px-2.5 py-1 rounded-lg bg-[#8E0B1E]/40 hover:bg-[#8E0B1E] border border-[#E11D48]/50 text-rose-200 text-[11px] font-bold cursor-pointer">حذف</button>' +
+                            '<div class="flex items-center justify-end gap-2 mt-3 pt-2.5 border-t border-[#2E3340]">' +
+                                '<button type="button" data-edit-cat-id="' + escapeHtml(item.id) + '" class="btn-dark-pill px-3.5 py-1 text-xs font-extrabold text-[#93C5FD] cursor-pointer">تعديل</button>' +
+                                '<button type="button" data-del-cat-id="' + escapeHtml(item.id) + '" class="px-3.5 py-1 rounded-xl bg-[#8E0B1E]/35 hover:bg-[#8E0B1E] border border-[#E11D48]/60 text-rose-200 text-xs font-extrabold cursor-pointer">حذف</button>' +
                             '</div>';
                     }
 
@@ -2925,7 +2925,8 @@
                                     '</div>' +
                                     priceHtml +
                                 '</div>' +
-                                '<div class="pkg-plain-details mt-2">' + escapeHtml(item.details) + '</div>' +
+                                '<div class="pkg-plain-details mt-2 font-en text-left" dir="ltr">' + escapeHtml(item.details) + '</div>' +
+                                arDetailsHtml +
                                 adminBtnsHtml +
                             '</div>' +
                         '</div>';
@@ -2980,9 +2981,10 @@
                 var badgeEl = document.getElementById('cat_item_badge');
                 var priceEl = document.getElementById('cat_item_price');
                 var detailsEl = document.getElementById('cat_item_details');
+                var detailsArEl = document.getElementById('cat_item_details_ar');
 
                 if (item) {
-                    heading.textContent = 'تعديل الباكدج / الإضافة';
+                    heading.textContent = 'تعديل الباكيدج / الإضافة';
                     idEl.value = item.id;
                     origAddonEl.value = item.category === 'Add-ons' ? '1' : '0';
                     catEl.value = item.category || 'Photo Packages';
@@ -2990,8 +2992,9 @@
                     badgeEl.value = item.badge || '';
                     priceEl.value = item.price || 0;
                     detailsEl.value = item.details || '';
+                    if (detailsArEl) detailsArEl.value = item.detailsAr || '';
                 } else {
-                    heading.textContent = 'إضافة باكدج / إضافة جديدة';
+                    heading.textContent = 'إضافة باكيدج / إضافة جديدة';
                     idEl.value = '';
                     origAddonEl.value = '0';
                     catEl.value = 'Photo Packages';
@@ -2999,6 +3002,7 @@
                     badgeEl.value = '';
                     priceEl.value = '';
                     detailsEl.value = '';
+                    if (detailsArEl) detailsArEl.value = '';
                 }
                 openModal('modal_catalog_item');
             }
@@ -3428,7 +3432,7 @@
                         (bk.notes ? '<div class="bg-[#16181D] border border-[#2E3340] rounded-xl p-3 text-xs text-[#D1D5DB]"><span class="text-[#9CA3AF] font-bold block mb-1">ملاحظات:</span>' + escapeHtml(bk.notes) + '</div>' : '') +
                         '<div class="grid grid-cols-2 sm:grid-cols-3 gap-2 pt-2">' +
                             '<button type="button" data-edit-booking-id="' + escapeHtml(bk.id) + '" class="btn-blue-primary py-2.5 px-3 text-xs font-black cursor-pointer">تعديل البيانات</button>' +
-                            '<button type="button" data-receipt-booking-id="' + escapeHtml(bk.id) + '" class="btn-dark-pill py-2.5 px-3 text-xs font-black text-[#FBBF24] cursor-pointer">إيصال حجز PNG</button>' +
+                            '<button type="button" data-receipt-booking-id="' + escapeHtml(bk.id) + '" class="btn-dark-pill py-2.5 px-3 text-xs font-black text-[#FBBF24] cursor-pointer">إيصال حجز JPG</button>' +
                             '<button type="button" data-quick-del-booking="' + escapeHtml(bk.id) + '" class="py-2.5 px-3 rounded-xl bg-[#8E0B1E]/50 hover:bg-[#8E0B1E] border border-[#E11D48] text-rose-100 text-xs font-black cursor-pointer col-span-2 sm:col-span-1">حذف الحجز</button>' +
                         '</div>' +
                     '</div>';
@@ -3768,7 +3772,7 @@
                     ctx.fillText(noteItems[n], canvas.width - 75, y + 50 + (n * 34));
                 }
 
-                var dataUrl = canvas.toDataURL('image/png');
+                var dataUrl = canvas.toDataURL('image/jpeg', 0.95);
                 var imgEl = document.getElementById('receiptPreviewImage');
                 if (imgEl) imgEl.src = dataUrl;
                 openModal('modal_receipt');
@@ -4265,7 +4269,8 @@
                         name: document.getElementById('cat_item_name').value.trim(),
                         badge: document.getElementById('cat_item_badge').value.trim(),
                         price: Number(document.getElementById('cat_item_price').value) || 0,
-                        details: document.getElementById('cat_item_details').value.trim()
+                        details: document.getElementById('cat_item_details').value.trim(),
+                        detailsAr: (document.getElementById('cat_item_details_ar') ? document.getElementById('cat_item_details_ar').value.trim() : '')
                     };
 
                     if (idVal && origIsAddon === newIsAddon) {
@@ -4287,6 +4292,10 @@
                     saveState();
                     closeModal('modal_catalog_item');
                     renderCatalog();
+                    if (!document.getElementById('view_packages_only').classList.contains('hidden')) {
+                        renderPackagesShowcaseTopOffers();
+                        renderViewOnlyCatalog();
+                    }
                     showToast('تم حفظ البيانات بنجاح');
                 });
 
@@ -4391,6 +4400,10 @@
                     saveState();
                     closeModal('modal_offer');
                     renderOffers();
+                    if (!document.getElementById('view_packages_only').classList.contains('hidden')) {
+                        renderPackagesShowcaseTopOffers();
+                        renderViewOnlyCatalog();
+                    }
                     showToast('تم حفظ العرض بنجاح');
                 });
 
@@ -4403,6 +4416,10 @@
                             toff.active = !toff.active;
                             saveState();
                             renderOffers();
+                            if (!document.getElementById('view_packages_only').classList.contains('hidden')) {
+                                renderPackagesShowcaseTopOffers();
+                                renderViewOnlyCatalog();
+                            }
                         }
                         return;
                     }
@@ -4423,6 +4440,10 @@
                             state.offers = state.offers.filter(function (o) { return o.id !== did; });
                             saveState();
                             renderOffers();
+                            if (!document.getElementById('view_packages_only').classList.contains('hidden')) {
+                                renderPackagesShowcaseTopOffers();
+                                renderViewOnlyCatalog();
+                            }
                             showToast('تم حذف العرض');
                         });
                     }
@@ -4473,13 +4494,73 @@
                     var canvas = document.getElementById('receiptExportCanvas');
                     if (!canvas) return;
                     var bk = state.bookings.find(function (b) { return b.id === currentReceiptBookingId; });
-                    var a = document.createElement('a');
-                    a.href = canvas.toDataURL('image/png');
-                    a.download = 'receipt-' + (bk && bk.groomName ? bk.groomName.replace(/\s+/g, '-') : 'booking') + '.png';
-                    document.body.appendChild(a);
-                    a.click();
-                    document.body.removeChild(a);
-                    showToast('تم تحميل صورة الإيصال');
+                    var fileName = 'receipt-' + (bk && bk.groomName ? bk.groomName.replace(/\s+/g, '-') : 'booking') + '.jpg';
+                    canvas.toBlob(function (blob) {
+                        if (blob) {
+                            var blobUrl = URL.createObjectURL(blob);
+                            var a = document.createElement('a');
+                            a.href = blobUrl;
+                            a.download = fileName;
+                            document.body.appendChild(a);
+                            a.click();
+                            document.body.removeChild(a);
+                            setTimeout(function () { URL.revokeObjectURL(blobUrl); }, 2000);
+                        } else {
+                            var aFallback = document.createElement('a');
+                            aFallback.href = canvas.toDataURL('image/jpeg', 0.95);
+                            aFallback.download = fileName;
+                            document.body.appendChild(aFallback);
+                            aFallback.click();
+                            document.body.removeChild(aFallback);
+                        }
+                        showToast('تم حفظ صورة الإيصال JPG بنجاح');
+                    }, 'image/jpeg', 0.95);
+                });
+
+                document.getElementById('shareReceiptWhatsappBtn').addEventListener('click', function () {
+                    var canvas = document.getElementById('receiptExportCanvas');
+                    var bk = state.bookings.find(function (b) { return b.id === currentReceiptBookingId; });
+                    if (!bk || !canvas) return;
+                    var fileName = 'receipt-' + (bk.groomName ? bk.groomName.replace(/\s+/g, '-') : 'booking') + '.jpg';
+                    var rem = Math.max(0, (Number(bk.total) || 0) - (Number(bk.paid) || 0));
+                    var captionMsg = 'إيصال حجز DEGO OWAYS PHOTOGRAPHY\n' +
+                        'العريس: ' + bk.groomName + '\n' +
+                        'التاريخ: ' + bk.date + '\n' +
+                        'الإجمالي: ' + formatMoney(bk.total) + ' | المدفوع: ' + formatMoney(bk.paid) + ' | المتبقي: ' + formatMoney(rem);
+
+                    canvas.toBlob(function (blob) {
+                        if (blob && navigator.canShare && navigator.share) {
+                            try {
+                                var jpgFile = new File([blob], fileName, { type: 'image/jpeg' });
+                                if (navigator.canShare({ files: [jpgFile] })) {
+                                    navigator.share({
+                                        files: [jpgFile],
+                                        title: 'إيصال حجز ' + bk.groomName,
+                                        text: captionMsg
+                                    }).catch(function () {});
+                                    return;
+                                }
+                            } catch (errShare) {}
+                        }
+
+                        if (blob) {
+                            var blobUrl = URL.createObjectURL(blob);
+                            var a = document.createElement('a');
+                            a.href = blobUrl;
+                            a.download = fileName;
+                            document.body.appendChild(a);
+                            a.click();
+                            document.body.removeChild(a);
+                            setTimeout(function () { URL.revokeObjectURL(blobUrl); }, 2000);
+                        }
+
+                        var waNum = normalizePhoneForWa(bk.phone);
+                        var waUrl = waNum
+                            ? ('https://wa.me/' + waNum + '?text=' + encodeURIComponent(captionMsg))
+                            : ('https://wa.me/?text=' + encodeURIComponent(captionMsg));
+                        showToast('تم حفظ صورة JPG وفتح واتساب لإرفاقها للعريس');
+                        window.open(waUrl, '_blank', 'noopener,noreferrer');
+                    }, 'image/jpeg', 0.95);
                 });
 
                 document.getElementById('shareReceiptWhatsappBtn').addEventListener('click', function () {
@@ -4505,7 +4586,12 @@
                     var phoneInput = document.getElementById('sharePackagesWaPhoneInput');
                     var msgInput = document.getElementById('sharePackagesPreLinkMsgInput');
                     if (phoneInput) phoneInput.value = (state.shareConfig && state.shareConfig.packagesPhone) || '';
-                    if (msgInput) msgInput.value = (state.shareConfig && state.shareConfig.packagesPreMessage) || 'ادخل على اللينك لتصفح الباكدجات والتفاصيل:';
+                    if (msgInput) {
+                        var savedMsg = (state.shareConfig && state.shareConfig.packagesPreMessage) || '';
+                        msgInput.value = (!savedMsg || savedMsg === 'ادخل على اللينك لتصفح الباكدجات والتفاصيل:')
+                            ? 'ادخل على اللينك للباكيدجات والتفاصيل:'
+                            : savedMsg;
+                    }
                     if (urlField) urlField.value = 'جاري تجهيز الرابط...';
                     openModal('modal_share_links');
                     buildPackagesShareUrlAsync(function (shortUrl) {
